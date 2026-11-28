@@ -3,6 +3,7 @@ DOCKER ?= docker
 DEVICES ?= venu445mm vivoactive4
 LOCAL_DEVICES ?= venu445mm vivoactive4
 DEVICE ?= venu445mm
+PRODUCTS := $(shell grep -o 'product id="[^"]*"' manifest.xml | sed 's/product id="//;s/"//')
 PROJECT ?= wake-me-at
 UNIT_TEST ?= 0
 VERSION := $(shell cat VERSION)
@@ -111,7 +112,7 @@ stations:
 	python3 tools/generate_stations.py
 
 devices:
-	@echo $(DEVICES)
+	@echo $(PRODUCTS) | tr ' ' '\n'
 
 clean:
 	rm -rf bin dist

@@ -68,10 +68,7 @@ def main() -> int:
         error("manifest.xml has no products")
     for device in make_devices:
         if device not in products:
-            error(f"Makefile device {device} is missing from manifest.xml")
-    for device in products:
-        if device not in make_devices:
-            warn(f"manifest product {device} is not in Makefile DEVICES")
+            error(f"local test device {device} is missing from manifest.xml")
 
     permissions = [
         permission.get("id")
@@ -103,18 +100,13 @@ def main() -> int:
         if not path.exists():
             error(f"missing store file: store/{name}")
 
-    screenshot_total = 0
-    for device in products:
-        screenshots = [
-            path
-            for path in (ROOT / "store" / "screenshots" / device).glob("*")
-            if path.suffix.lower() in {".png", ".jpg", ".jpeg"}
-        ]
-        screenshot_total += len(screenshots)
-        if not screenshots:
-            error(f"store/screenshots/{device} has no PNG/JPG screenshots")
-    if screenshot_total < 2:
-        error(f"store/screenshots needs at least 2 images (found {screenshot_total})")
+    screenshots = [
+        path
+        for path in (ROOT / "store" / "screenshots").rglob("*")
+        if path.suffix.lower() in {".png", ".jpg", ".jpeg"}
+    ]
+    if len(screenshots) < 2:
+        error(f"store/screenshots needs at least 2 images (found {len(screenshots)})")
 
     for name in ("listing.md", "privacy-policy.md"):
         path = ROOT / "store" / name

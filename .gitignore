@@ -1,0 +1,11 @@
+.env
+bin/
+build/
+dist/
+core.*
+*.prg
+*.iq
+*.iq.sha256
+*.der
+*.pem
+*.log

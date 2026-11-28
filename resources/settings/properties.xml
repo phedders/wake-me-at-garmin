@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<properties>
+    <property id="destination" type="string"></property>
+    <property id="stations" type="string"></property>
+    <property id="range" type="number">500</property>
+    <property id="alert" type="number">2</property>
+    <property id="devMode" type="boolean">false</property>
+</properties>

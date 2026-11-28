@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<strings>
+    <string id="AppName">wake-me-at</string>
+
+    <string id="DestinationTitle">Destination station code</string>
+    <string id="DestinationPrompt">Three-letter UK station code, for example CDS for Coulsdon South.</string>
+    <string id="StationsTitle">Saved station codes</string>
+    <string id="StationsPrompt">Comma-separated codes shown in the on-watch picker, for example CDS,BTN,VIC.</string>
+    <string id="RangeTitle">Alert distance</string>
+    <string id="AlertTitle">Alert type</string>
+
+    <string id="Range100">100 m</string>
+    <string id="Range200">200 m</string>
+    <string id="Range300">300 m</string>
+    <string id="Range500">500 m</string>
+    <string id="Range800">800 m</string>
+    <string id="Range1000">1 km</string>
+    <string id="Range1600">1.6 km</string>
+    <string id="Range2000">2 km</string>
+
+    <string id="AlertVibrate">Vibrate</string>
+    <string id="AlertTone">Sound</string>
+    <string id="AlertBoth">Vibrate + sound</string>
+
+    <string id="DevGroupTitle">Developer</string>
+    <string id="DevGroupDescription">Testing tools. Leave developer mode off for normal use.</string>
+    <string id="DevModeTitle">Developer mode (replay test locations)</string>
+</strings>

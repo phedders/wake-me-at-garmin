@@ -1,0 +1,38 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build CI image
+        run: docker build -t wake-me-at-ci -f docker/ci.Dockerfile .
+
+      - name: Unit tests (headless simulator)
+        run: |
+          docker run --rm --entrypoint bash \
+            -v "$PWD":/work -w /work \
+            wake-me-at-ci scripts/ci-test-inner.sh
+
+      - name: Build debug .prg files
+        run: make build
+
+      - name: Package release .iq
+        run: make package
+
+      - name: Verify store assets
+        run: python3 tools/check_release.py
+
+      - name: Upload artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: wake-me-at-${{ github.sha }}
+          path: |
+            dist/*.iq
+            dist/SHA256SUMS
+            bin/*.prg

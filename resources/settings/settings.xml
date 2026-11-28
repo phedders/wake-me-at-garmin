@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<settings>
+    <setting propertyKey="@Properties.destination" title="@Strings.DestinationTitle" prompt="@Strings.DestinationPrompt">
+        <settingConfig type="alphaNumeric" maxLength="3" />
+    </setting>
+
+    <setting propertyKey="@Properties.stations" title="@Strings.StationsTitle" prompt="@Strings.StationsPrompt">
+        <settingConfig type="alphaNumeric" />
+    </setting>
+
+    <setting propertyKey="@Properties.range" title="@Strings.RangeTitle">
+        <settingConfig type="list">
+            <listEntry value="100">@Strings.Range100</listEntry>
+            <listEntry value="200">@Strings.Range200</listEntry>
+            <listEntry value="300">@Strings.Range300</listEntry>
+            <listEntry value="500">@Strings.Range500</listEntry>
+            <listEntry value="800">@Strings.Range800</listEntry>
+            <listEntry value="1000">@Strings.Range1000</listEntry>
+            <listEntry value="1600">@Strings.Range1600</listEntry>
+            <listEntry value="2000">@Strings.Range2000</listEntry>
+        </settingConfig>
+    </setting>
+
+    <setting propertyKey="@Properties.alert" title="@Strings.AlertTitle">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.AlertVibrate</listEntry>
+            <listEntry value="1">@Strings.AlertTone</listEntry>
+            <listEntry value="2">@Strings.AlertBoth</listEntry>
+        </settingConfig>
+    </setting>
+
+    <group id="developer" title="@Strings.DevGroupTitle" description="@Strings.DevGroupDescription">
+        <setting propertyKey="@Properties.devMode" title="@Strings.DevModeTitle">
+            <settingConfig type="boolean" />
+        </setting>
+    </group>
+</settings>

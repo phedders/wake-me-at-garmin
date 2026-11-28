@@ -1,0 +1,51 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check tag matches VERSION
+        run: |
+          test "v$(cat VERSION)" = "${GITHUB_REF_NAME}" || {
+            echo "Tag ${GITHUB_REF_NAME} does not match VERSION=v$(cat VERSION)"
+            exit 1
+          }
+
+      - name: Install developer key
+        env:
+          CIQ_DEVELOPER_KEY_B64: ${{ secrets.CIQ_DEVELOPER_KEY_B64 }}
+        run: |
+          test -n "$CIQ_DEVELOPER_KEY_B64" || {
+            echo "Missing CIQ_DEVELOPER_KEY_B64 secret"
+            exit 1
+          }
+          mkdir -p build
+          echo "$CIQ_DEVELOPER_KEY_B64" | base64 -d > build/developer_key.der
+
+      - name: Build and package
+        run: |
+          make build
+          make package
+
+      - name: Prepare release notes
+        run: |
+          cp "store/release-notes/$(cat VERSION).md" release-notes.md
+
+      - name: Publish GitHub release
+        uses: softprops/action-gh-release@v2
+        with:
+          body_path: release-notes.md
+          files: |
+            dist/*.iq
+            dist/SHA256SUMS
+            bin/*.prg

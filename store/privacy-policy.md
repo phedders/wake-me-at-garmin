@@ -1,7 +1,7 @@
 # Wake Me At — Privacy Policy
 
 **Effective date:** 28 November 2026
-**Data controller:** TODO (your name or company, contact details)
+**Data controller:** None applicable
 
 Wake Me At is a Garmin Connect IQ watch app that alerts you as you approach a
 selected UK railway station.
@@ -45,7 +45,7 @@ The app is not directed at children under 13.
 
 Because the app does not collect or retain personal data on a server, there is
 no server-side data to access, correct or delete. Uninstalling the app removes
-its on-device settings. For questions, contact the data controller above.
+its on-device settings. For questions, see the open source code.
 
 ## Changes
 
@@ -54,4 +54,4 @@ listing and the effective date will change.
 
 ## Contact
 
-TODO — support email and, if available, a support URL.
+No support is provided and no contract is entered into. The source code is open; you can examine it, modify it and rebuild it.

@@ -1,5 +1,9 @@
 # Third-party notices
 
+The Wake Me At application code is licensed under GPL-3.0-only; see
+[LICENSE](LICENSE). The bundled station data is licensed separately under the
+Open Government Licence v3.0, as described below.
+
 ## UK railway station data
 
 Station names, CRS codes and coordinates are derived from

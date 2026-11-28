@@ -6,7 +6,7 @@
       (support email, support URL, privacy policy URL, controller name).
 - [ ] Host `store/privacy-policy.md` at a public URL and put that URL in the
       listing.
-- [ ] Decide on the licence for the source code and add a `LICENSE` file.
+- [x] GPL-3.0-only `LICENSE` file added.
 - [ ] Confirm the app name does not conflict with an existing store listing.
 - [ ] Keep the Open Government Licence attribution for the station data.
 

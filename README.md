@@ -280,3 +280,13 @@ tools/generate_stations.py       CSV -> Monkey C table
 - Settings need a phone sync before they reach the watch. A destination chosen
   on the watch is stored on the watch and may be overwritten the next time
   settings are saved from the phone.
+
+## License
+
+Copyright © 2026 the Wake Me At contributors.
+
+The application code is licensed under the **GNU General Public License v3.0
+only** (`GPL-3.0-only`). See [LICENSE](LICENSE) for the full text.
+
+The bundled UK railway station data is separately licensed under the Open
+Government Licence v3.0; see [THIRD_PARTY.md](THIRD_PARTY.md).

@@ -4,10 +4,15 @@ A Connect IQ watch app for UK train journeys. Pick a station, start the app,
 and the watch vibrates and/or beeps when you get close to it — so you can nap
 without missing your stop.
 
-Built for:
+Local development and testing target:
 
 - **Garmin Venu 4 45 mm** (`venu445mm`)
 - **Garmin Vivoactive 4** (`vivoactive4`)
+
+The store package supports the wider compatible-device list in
+`manifest.xml` (Fenix, Epix, Forerunner, Venu, Vivoactive, Instinct 3,
+Enduro, MARQ and D2 families). The Instinct 2 / 2S / 2X / Crossover models are
+excluded because this app exceeds their 96 KiB watch-app memory limit.
 
 ## How it works
 

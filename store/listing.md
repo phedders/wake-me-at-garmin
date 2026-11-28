@@ -11,7 +11,7 @@ before submitting.
 - **Category:** Navigation
 - **Price:** Free
 - **Version:** 0.1.0
-- **Supported devices:** Venu 4 45 mm (`venu445mm`), Vivoactive 4 (`vivoactive4`)
+- **Supported devices:** all compatible devices in `manifest.xml` (Fenix, Epix, Forerunner, Venu, Vivoactive, Instinct 3, Enduro, MARQ and D2 families). Instinct 2 / 2S / 2X / Crossover are excluded by their 96 KiB memory limit.
 - **Minimum API level:** 3.2.0
 - **Permissions:** Positioning (GPS) only
 - **Languages:** English
@@ -32,7 +32,7 @@ FEATURES
 • Vibrate, sound or both
 • Adaptive GPS: one fix every few minutes when far away, continuous updates
   on the final approach, and the GPS is off between checks
-• Developed for Venu 4 45 mm and Vivoactive 4
+• Tested on Venu 4 45 mm and Vivoactive 4; available on other compatible models
 
 SETTINGS (Garmin Connect)
 • Destination station code, for example CDS for Coulsdon South
